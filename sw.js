@@ -1,6 +1,6 @@
 // Service worker — Receitas e Sobremesas (LF Design)
 // Muda VERSAO sempre que publicar alterações, para forçar atualização nos telemóveis.
-const VERSAO = 'receitas-v1.1';
+const VERSAO = 'receitas-v1.3';
 const BASE = ['./', 'index.html', 'manifest.webmanifest', 'icons/favicon.svg', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-maskable-512.png', 'icons/apple-touch-icon.png'];
 
 self.addEventListener('install', e => {
